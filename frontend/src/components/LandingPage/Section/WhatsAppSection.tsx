@@ -19,7 +19,7 @@ export const WhatsAppSection = () => {
         </p>
 
         <a
-          href="https://wa.me/6283824032460?text=Halo,%20ada%20yang%20ingin%20didiskusikan%20terkait%20stiker..."
+          href="https://wa.me/628888888888?text=Halo,%20ada%20yang%20ingin%20didiskusikan%20terkait%20stiker..."
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center gap-4 border border-[#25D366]/40 text-[#E0D7D7] px-10 py-4 rounded-none font-bold tracking-widest hover:bg-[#25D366]/10 transition-all group relative z-10 uppercase text-xs">
